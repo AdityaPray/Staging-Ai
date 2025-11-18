@@ -1,21 +1,22 @@
+# All possible virtual environments
 venv/
+*/venv/
+env/
+*/env/
+.ai_env/
+*/.ai_env/
+
+# Python caches
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-*.dll
-*.so
-*.dylib
 
-# Model checkpoints
-*.ckpt
-*.safetensors
-*.bin
-
-# Diffusers cache
+# SD Models & cache
 huggingface/
 cache/
-.cache/
+models/
+checkpoints/
+*.ckpt
+*.safetensors
 
-# Outputs
+# Generated outputs
 static/outputs/
