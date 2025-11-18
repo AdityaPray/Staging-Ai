@@ -1,0 +1,21 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.so
+*.dylib
+
+# Model checkpoints
+*.ckpt
+*.safetensors
+*.bin
+
+# Diffusers cache
+huggingface/
+cache/
+.cache/
+
+# Outputs
+static/outputs/
