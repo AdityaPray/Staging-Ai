@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head><title>Virtual Interior - ControlNet</title></head>
+  <body>
+    <h2>Virtual Interior (ControlNet + Stable Diffusion)</h2>
+    <form action="/generate" method="post" enctype="multipart/form-data">
+      <label>Upload gambar ruangan kosong (jpg/png):</label><br/>
+      <input type="file" name="image" accept="image/*" required /><br/><br/>
+
+      <label>Lebar (m):</label>
+      <input type="number" name="width" value="4.0" step="0.1" min="1" max="20"/>
+
+      <label>Panjang (m):</label>
+      <input type="number" name="length" value="5.0" step="0.1" min="1" max="20"/><br/><br/>
+
+      <label>Gaya:</label>
+      <select name="style">
+        <option>Modern</option>
+        <option>Klasik</option>
+        <option>Minimalis</option>
+        <option>Retro</option>
+      </select><br/><br/>
+
+      <button type="submit">Generate Furnitur</button>
+    </form>
+    <hr/>
+    <p>Hasil akan muncul di bawah setelah generate selesai (bisa butuh beberapa detik — menit tergantung hardware).</p>
+  </body>
+</html>

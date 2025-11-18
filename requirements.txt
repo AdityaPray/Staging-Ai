@@ -1,0 +1,11 @@
+flask
+torch              # versi sesuai CUDA di mesin Anda, contoh: torch==2.2.0+cu121
+diffusers>=0.23.0
+transformers>=4.30.0
+accelerate
+safetensors
+opencv-python
+numpy
+Pillow
+rembg              # optional, kalau mau hapus background sumber furniture lama
+iptcinfo3          # optional
